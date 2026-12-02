@@ -1,6 +1,6 @@
 cask "triton" do
-  version "1.7.0"
-  sha256 "0275e97b6160472b88b182e00a2d373392453bf8c7d6048eee4708e24171ab5d"
+  version "1.7.1"
+  sha256 "ac57e87c295c33afaf20e5859eea4723ae46e5c0bb1679b045aea6f702e75051"
 
   url "https://github.com/otaviocc/Triton/releases/download/#{version}/OMG.zip"
   name "Triton"
